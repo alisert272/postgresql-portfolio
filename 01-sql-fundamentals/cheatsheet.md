@@ -26,3 +26,21 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 \- HAVING içinde sadece GROUP BY sütunu veya aggregate kullanılır.
 
+
+
+\## NULL notları
+
+\- NULL "bilinmiyor" demektir. NULL ile karşılaştırma UNKNOWN verir, WHERE sadece TRUE satırları getirir.
+
+\- NULL kontrolü için = NULL değil, IS NULL / IS NOT NULL kullanılır.
+
+\- city <> 'Ankara' NULL satırları getirmez. Dahil etmek için: ... OR city IS NULL
+
+\- COALESCE(a, b): a NULL ise b'yi gösterir. Tablodaki veriyi değiştirmez.
+
+\- SELECT içindeki COALESCE sadece etiketler, GROUP BY içindeki gruplamayı değiştirir.
+
+\- NULLIF(a, b): a ile b eşitse NULL döndürür (boş metni NULL yapmak için).
+
+\- COALESCE(NULLIF(city, ''), 'Belirtilmemis'): hem NULL'ı hem boş metni yakalar.
+

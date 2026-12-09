@@ -16,5 +16,7 @@
 
 | 1.1 | SELECT, WHERE, ORDER BY, GROUP BY, HAVING tekrarı | ✅ |
 
-| 1.2 | NULL yönetimi, COALESCE | ⬜ |
+| 1.2 | NULL yönetimi, COALESCE | ✅ |
+
+| 1.3 | Metin ve tarih fonksiyonları | ⬜ |
 
