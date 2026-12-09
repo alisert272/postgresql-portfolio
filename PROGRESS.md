@@ -1,0 +1,18 @@
+\# İlerleme Takibi
+
+
+
+| Ders | Konu | Durum |
+
+|---|---|---|
+
+| 0.1 | Seviye testi | ✅ |
+
+| 0.2 | Temiz ortam, ecommerce\_db | ✅ |
+
+| 0.3 | psql, Git kimliği, GitHub repo | ✅ |
+
+| 0.4 | Repo klonlama, klasör yapısı, PROGRESS.md | 🔄 |
+
+| 1.1 | SELECT, WHERE, ORDER BY, GROUP BY, HAVING tekrarı | ⬜ |
+
