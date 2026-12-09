@@ -18,5 +18,7 @@
 
 | 1.2 | NULL yönetimi, COALESCE | ✅ |
 
-| 1.3 | Metin ve tarih fonksiyonları | ⬜ |
+| 1.3 | Metin ve tarih fonksiyonları | ✅ |
+
+| 1.4 | Tarih fonksiyonları | ⬜ |
 

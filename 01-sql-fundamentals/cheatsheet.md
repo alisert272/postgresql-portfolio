@@ -44,3 +44,17 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 \- COALESCE(NULLIF(city, ''), 'Belirtilmemis'): hem NULL'ı hem boş metni yakalar.
 
+
+
+\## Metin fonksiyonları
+
+\- UPPER, LOWER, LENGTH, TRIM, SUBSTRING, SPLIT\_PART
+
+\- || ile birleştirirken NULL varsa sonuç NULL. CONCAT NULL'ı atlar.
+
+\- Büyük/küçük harf duyarsız arama: LOWER(sütun) = 'ahmet' veya ILIKE
+
+\- İç içe fonksiyonlar içten dışa çalışır. Etiket (COALESCE) kesilmesin diyorsan en dışa koy.
+
+\- Hatasız çalışıp boş dönen sorgu: önce sütun adını kontrol et.
+
