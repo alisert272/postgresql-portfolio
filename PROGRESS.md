@@ -12,7 +12,7 @@
 
 | 0.3 | psql, Git kimliği, GitHub repo | ✅ |
 
-| 0.4 | Repo klonlama, klasör yapısı, PROGRESS.md | 🔄 |
+| 0.4 | Repo klonlama, klasör yapısı, PROGRESS.md | ✅ |
 
 | 1.1 | SELECT, WHERE, ORDER BY, GROUP BY, HAVING tekrarı | ⬜ |
 
