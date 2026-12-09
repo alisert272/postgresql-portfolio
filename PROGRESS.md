@@ -14,5 +14,7 @@
 
 | 0.4 | Repo klonlama, klasör yapısı, PROGRESS.md | ✅ |
 
-| 1.1 | SELECT, WHERE, ORDER BY, GROUP BY, HAVING tekrarı | ⬜ |
+| 1.1 | SELECT, WHERE, ORDER BY, GROUP BY, HAVING tekrarı | ✅ |
+
+| 1.2 | NULL yönetimi, COALESCE | ⬜ |
 
