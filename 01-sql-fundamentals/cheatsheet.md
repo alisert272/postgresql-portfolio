@@ -46,6 +46,8 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 
 
+
+
 \## Metin fonksiyonları
 
 \- UPPER, LOWER, LENGTH, TRIM, SUBSTRING, SPLIT\_PART
@@ -57,4 +59,20 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 \- İç içe fonksiyonlar içten dışa çalışır. Etiket (COALESCE) kesilmesin diyorsan en dışa koy.
 
 \- Hatasız çalışıp boş dönen sorgu: önce sütun adını kontrol et.
+
+
+
+
+
+\## Tarih fonksiyonları
+
+\- EXTRACT(YEAR FROM x): yıl/ay/gün çeker. DATE\_TRUNC('month', x): tarihi aya yuvarlar.
+
+\- AGE(x): bugüne kadar geçen süre. EXTRACT(YEAR FROM AGE(x)) ile yaş bulunur.
+
+\- DATE + INTERVAL '7 days' ile tarih aritmetiği. İki DATE farkı gün sayısı verir.
+
+\- NULL tarih üzerinde yapılan her fonksiyon NULL döner. WHERE koşulu UNKNOWN olur, satır elenir.
+
+\- GROUP BY içinde dönüşümü (EXTRACT) tekrar yaz.
 

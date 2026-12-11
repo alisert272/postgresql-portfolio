@@ -20,5 +20,7 @@
 
 | 1.3 | Metin ve tarih fonksiyonları | ✅ |
 
-| 1.4 | Tarih fonksiyonları | ⬜ |
+| 1.4 | Tarih fonksiyonları | ✅ |
+
+| 1.5 | CHECK, ALTER TABLE, NUMERIC | ⬜ |
 
