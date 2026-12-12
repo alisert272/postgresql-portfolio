@@ -24,5 +24,7 @@
 
 | 1.5 | CHECK, ALTER TABLE, NUMERIC | ✅ |
 
-| 1.6 | UPDATE, DELETE, RETURNING, CASE WHEN | ⬜ |
+| 1.6 | UPDATE, DELETE, RETURNING, CASE WHEN | ✅ |
+
+| 1.7 | Modül 1 kapanış testi, cheatsheet son hali | ⬜ |
 

@@ -94,3 +94,23 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 \- DELETE'ten önce aynı WHERE ile SELECT çalıştır.
 
+
+
+
+
+\## UPDATE, DELETE, CASE
+
+\- Güvenli yazma: önce aynı WHERE ile SELECT, sonra UPDATE/DELETE, sonra tekrar SELECT ile doğrula.
+
+\- WHERE yazmazsan UPDATE/DELETE tüm tabloyu etkiler.
+
+\- RETURNING: değişen/silinen satırı anında gösterir (PostgreSQL'e özgü).
+
+\- UPDATE de CHECK kısıtlamasından geçer. UPDATE yeni ID üretmez, sadece INSERT üretir.
+
+\- Satırı tek tanımlamak için UNIQUE/PK sütunu (email, id) kullan, isim değil.
+
+\- CASE WHEN üstten aşağı bakar, ilk TRUE olanı seçer. NULL'ı en üstte IS NULL ile yakala, yoksa sessizce ELSE'e düşer.
+
+\- COALESCE NULL'ı değere çevirir, CASE ise karar üretir. Sahte değer (0) kötü etiket doğurabilir.
+
