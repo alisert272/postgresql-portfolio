@@ -22,5 +22,7 @@
 
 | 1.4 | Tarih fonksiyonları | ✅ |
 
-| 1.5 | CHECK, ALTER TABLE, NUMERIC | ⬜ |
+| 1.5 | CHECK, ALTER TABLE, NUMERIC | ✅ |
+
+| 1.6 | UPDATE, DELETE, RETURNING, CASE WHEN | ⬜ |
 

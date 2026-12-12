@@ -76,3 +76,21 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 \- GROUP BY içinde dönüşümü (EXTRACT) tekrar yaz.
 
+
+
+
+
+\## Kısıtlamalar ve veri tipleri
+
+\- CHECK koşul sağlanmazsa INSERT/UPDATE reddedilir. Sonucu NULL olan değeri kabul eder, zorunlu için NOT NULL gerekir.
+
+\- Kısıtlamaya isim ver: ADD CONSTRAINT chk\_tablo\_sutun CHECK (...)
+
+\- Para için NUMERIC(10,2), FLOAT değil (0.1 + 0.2 = 0.3 false çıkar).
+
+\- ADD COLUMN eski satırlara NULL yazar. DROP COLUMN geri alınamaz.
+
+\- IDENTITY sayacı geri alınmaz, reddedilen INSERT bile ID tüketir.
+
+\- DELETE'ten önce aynı WHERE ile SELECT çalıştır.
+
