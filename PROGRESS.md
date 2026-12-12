@@ -26,5 +26,7 @@
 
 | 1.6 | UPDATE, DELETE, RETURNING, CASE WHEN | ✅ |
 
-| 1.7 | Modül 1 kapanış testi, cheatsheet son hali | ⬜ |
+| 1.7 | Modül 1 kapanış testi, cheatsheet son hali | ✅ |
+
+| 2.1 | PK/FK, ilişki türleri, orders tablosu | ⬜ |
 
