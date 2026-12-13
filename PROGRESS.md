@@ -28,5 +28,7 @@
 
 | 1.7 | Modül 1 kapanış testi, cheatsheet son hali | ✅ |
 
-| 2.1 | PK/FK, ilişki türleri, orders tablosu | ⬜ |
+| 2.1 | PK/FK, ilişki türleri, orders tablosu | ✅ |
+
+| 2.2 | INNER JOIN | ⬜ |
 

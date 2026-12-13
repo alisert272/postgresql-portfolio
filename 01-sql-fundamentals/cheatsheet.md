@@ -114,3 +114,33 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 \- COALESCE NULL'ı değere çevirir, CASE ise karar üretir. Sahte değer (0) kötü etiket doğurabilir.
 
+
+
+
+
+\## İlişkiler ve FK
+
+\- PK satırı tanımlar, FK başka tablonun PK'sına işaret eder. Referans bütünlüğünü veritabanı korur (SQLSTATE 23503).
+
+\- 1-N: "çok" tarafına FK koyulur (orders.customer\_id).
+
+\- ON DELETE: RESTRICT/NO ACTION (reddet), CASCADE (çocukları sil), SET NULL (FK'yı boşalt).
+
+\- Finansal kayıtlarda CASCADE kullanma. Müşteri silmek yerine is\_active = FALSE (soft delete).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
