@@ -30,5 +30,7 @@
 
 | 2.1 | PK/FK, ilişki türleri, orders tablosu | ✅ |
 
-| 2.2 | INNER JOIN | ⬜ |
+| 2.2 | INNER JOIN, LEFT JOIN | ✅ |
+
+| 2.4 | RIGHT JOIN, FULL JOIN, Self Join | ⬜ |
 

@@ -134,6 +134,22 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 
 
+\## JOIN
+
+\- INNER JOIN: sadece iki tarafta da eşleşenleri getirir.
+
+\- LEFT JOIN: soldaki tablonun tüm satırlarını korur, eşleşmeyenlerde sağ sütunlar NULL.
+
+\- Siparişi olmayanlar (anti-join): LEFT JOIN + WHERE sağ\_tablo.pk IS NULL
+
+\- LEFT JOIN'de COUNT(sağ.sütun) kullan, COUNT(\*) siparişsizi 1 sayar.
+
+\- SUM eşleşme yoksa NULL döner, COALESCE(SUM(...), 0) kullan.
+
+\- Sağ tablo filtresi WHERE'e yazılırsa LEFT JOIN bozulur, ON'a yaz.
+
+\- LEFT JOIN eşleşmeyen sağ satırı atar, eşleşmeyen sol satırı NULL'la korur.
+
 
 
 
