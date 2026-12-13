@@ -34,5 +34,7 @@
 
 | 2.4 | RIGHT JOIN, FULL JOIN, Self Join | ✅ |
 
-| 2.5 | Çoka-çok ilişki, order\_items | ⬜ |
+| 2.5 | Çoka-çok ilişki, order\_items | ✅ |
+
+| 2.6 | Normalizasyon (1NF, 2NF, 3NF) | ⬜ |
 

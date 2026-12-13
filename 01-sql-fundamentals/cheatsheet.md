@@ -170,5 +170,23 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 
 
+\## Çoka-çok ilişki
+
+\- N-N ilişki ara tabloyla kurulur (order\_items): iki tane 1-N FK.
+
+\- Bileşik PK: PRIMARY KEY (order\_id, product\_id) aynı çifti tekrar eklemeyi engeller.
+
+\- Geçmiş fiyat için unit\_price kalem satırında saklanır, products.price değişse de sipariş tutarı sabit kalır.
+
+\- Kalem, siparişin parçası: ON DELETE CASCADE. Satılmış ürün silinemez: RESTRICT.
+
+\- 3+ tablo JOIN'i zincir gibi eklenir, her JOIN kendi ON koşuluyla.
+
+\- SUM(quantity \* unit\_price): önce satır satır çarp, sonra topla. Toplam ile kalem toplamı karşılaştırılarak tutarsızlık yakalanır.
+
+
+
+
+
 
 
