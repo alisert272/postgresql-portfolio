@@ -32,5 +32,7 @@
 
 | 2.2 | INNER JOIN, LEFT JOIN | ✅ |
 
-| 2.4 | RIGHT JOIN, FULL JOIN, Self Join | ⬜ |
+| 2.4 | RIGHT JOIN, FULL JOIN, Self Join | ✅ |
+
+| 2.5 | Çoka-çok ilişki, order\_items | ⬜ |
 

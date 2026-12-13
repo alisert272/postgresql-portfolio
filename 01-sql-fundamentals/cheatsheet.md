@@ -154,6 +154,18 @@ FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY
 
 
 
+\## RIGHT, FULL, Self Join
+
+\- RIGHT JOIN = LEFT JOIN'in aynası. Genelde tabloları çevirip LEFT yazılır.
+
+\- FULL JOIN iki tarafı da korur, uyuşmazlık bulmak için kullanılır.
+
+\- Self Join: aynı tablo iki farklı takma adla (e, m) birleştirilir.
+
+\- Üstü olmayan satır için LEFT JOIN gerekir (INNER JOIN eler).
+
+
+
 
 
 
